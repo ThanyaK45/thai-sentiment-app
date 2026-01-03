@@ -1,0 +1,5 @@
+streamlit
+pandas
+scikit-learn
+pythainlp
+numpy>=2.0.0
