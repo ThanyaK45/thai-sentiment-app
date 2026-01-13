@@ -39,14 +39,3 @@ Since e-commerce datasets are often skewed (mostly positive reviews), accuracy c
 * **Model:** Logistic Regression
 * **Technique:** TF-IDF Vectorization + Class Weight Adjustment
 * **Key Metric:** Successfully improved the **Recall** for Negative sentiment significantly compared to the baseline model, ensuring better detection of critical feedback.
-
----
-
-## 🚀 How to Run Locally
-
-If you want to run this application on your local machine, follow these steps:
-
-**1. Clone the repository**
-```bash
-git clone [https://github.com/ThanyaK45/thai-sentiment-app.git](https://github.com/ThanyaK45/thai-sentiment-app.git)
-cd thai-sentiment-app
