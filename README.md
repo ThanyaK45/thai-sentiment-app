@@ -10,7 +10,7 @@ This project is an **End-to-End Natural Language Processing (NLP) Web Applicatio
 
 The goal is to help businesses automate feedback monitoring by filtering negative reviews for immediate attention. The model handles the complexity of the Thai language (no spaces between words) and addresses data imbalance issues typical in e-commerce datasets.
 
-**🔴 Try the Live Demo:** [Click here to open the App]([Put_Your_Streamlit_Share_Link_Here](https://thai-sentiment-app-fyo7kszwmjgczvbdukjtn5.streamlit.app/))
+**🔴 Try the Live Demo:** [Click here to open the App](https://thai-sentiment-app-fyo7kszwmjgczvbdukjtn5.streamlit.app/)
 
 ---
 
